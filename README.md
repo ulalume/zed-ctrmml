@@ -52,12 +52,6 @@ Example `settings.json` enabling arpeggio completions:
 - The same keys are accepted in `initialization_options`; `settings` wins, and a key removed from `settings` falls back to `initialization_options`. After changing `initialization_options`, restart the language server (Command Palette: `editor: restart language server`) or reload Zed.
 - `lsp.ctrmml.binary` (`path`, `arguments`, `env`) is honored too, if you want to run your own server binary.
 
-### Completion changes in language server v0.6.9
-
-- Chord and dyad completion bodies now default to the stacked, octave-carrying form (e.g. `f/a/>c`). Set `chord_stack_mode` to `"plain"` to restore the old close voicing (`f/a/c`).
-- Meta values (`#platform`, `#option`, `#timesig`, `#group`) insert with an explicit replace range: accepting a suggestion replaces the value token you were typing instead of appending to it.
-- Re-picking an FM instrument on an `@N fm` line replaces the previously inserted parameter block instead of leaving a duplicate behind.
-
 ## Use in Zed (local dev)
 
 1. In Zed, add this repo as a dev extension:
