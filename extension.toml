@@ -8,7 +8,7 @@ repository = "https://github.com/ulalume/zed-ctrmml"
 
 [grammars.ctrmml]
 repository = "https://github.com/ulalume/tree-sitter-ctrmml"
-rev = "335ed0bdfc6169219740fc4ce4d3f0a8e33d5f6a"
+rev = "e757bf361cee4562ae0c88ddbb2d6ad4cd1d4e31"
 
 [language_servers.ctrmml]
 name = "ctrmml LSP"
