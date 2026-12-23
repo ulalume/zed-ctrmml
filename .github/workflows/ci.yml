@@ -1,0 +1,16 @@
+name: CI
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v7
+      - run: rustup target add wasm32-wasip2 && rustup component add clippy rustfmt
+      - run: cargo fmt --check
+      - run: cargo clippy --target wasm32-wasip2 --locked -- -D warnings
