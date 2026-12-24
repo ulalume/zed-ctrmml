@@ -9,7 +9,7 @@ use zed_extension_api::{
 
 const LSP: &str = "ctrmml-lsp";
 /// Release of language-server-ctrmml the extension is tested with.
-const LSP_VERSION: &str = "0.10.0";
+const LSP_VERSION: &str = "0.11.0";
 
 struct CtrmmlExtension;
 
